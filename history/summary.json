@@ -4,13 +4,13 @@
     "url": "https://www.feuerwehr-bad-erlach.at",
     "icon": "https://www.feuerwehr-bad-erlach.at/wp-content/uploads/2020/07/cropped-Logo-Homepage-2.png",
     "slug": "homepage",
-    "status": "up",
+    "status": "down",
     "uptime": "99.52%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "84.52%",
+    "uptimeDay": "99.99%",
+    "uptimeWeek": "85.83%",
     "uptimeMonth": "88.58%",
     "uptimeYear": "98.62%",
-    "time": 1208,
+    "time": 1209,
     "timeDay": 4727,
     "timeWeek": 4654,
     "timeMonth": 1925,
@@ -47,7 +47,8 @@
       "2026-12-16": 471,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
-      "2026-12-13": 843
+      "2026-12-13": 843,
+      "2026-12-22": 0
     }
   }
 ]
